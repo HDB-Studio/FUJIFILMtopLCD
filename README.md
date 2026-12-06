@@ -133,6 +133,13 @@ UART0，115200，GPIO43/44。可查看 PTP DeviceInfo、支援的屬性列表與
 
 ## 版本
 
+### v0.1.0 Beta 9（2026-12-06）
+
+- 設定頁新增「提出議題」二維碼，掃描後開啟 `https://github.com/HDB-Studio/FUJIFILMtopLCD/issues`
+- 啟用 LVGL QR code 支援
+- 設定頁文字微調，為二維碼留出空間
+- 其餘功能同 Beta 8
+
 ### v0.1.0 Beta 8（2026-12-06）
 
 - Movie 頁改為簡潔錄影儀表盤
