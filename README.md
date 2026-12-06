@@ -137,6 +137,11 @@ UART0，115200，GPIO43/44。可查看 PTP DeviceInfo、支援的屬性列表與
 
 ## 版本
 
+### v0.1.0 Beta 2（2026-12-06）
+
+- 修正 `task_wdt: TWDT already initialized` 重複初始化錯誤
+- 其餘功能同 Beta 1
+
 ### v0.1.0 Beta 1（2026-12-06）
 
 - 首個公開預覽版
