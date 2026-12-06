@@ -52,10 +52,9 @@
 
 ## 燒錄
 
-Release 中提供兩個檔案：
+Release 只提供一個完整映像檔：
 
-- `FUJIFILMtopLCD-v0.1.0-full.bin`：16 MB 完整映像檔，包含 bootloader、分區表與應用程式，**首次燒錄請用這個**。
-- `FUJIFILMtopLCD-v0.1.0-app.bin`：僅應用程式，適合已經燒過完整映像檔、只升級應用的情況。
+- `FUJIFILMtopLCD-v0.1.0-full.bin`：16 MB 完整映像檔，包含 bootloader、分區表與應用程式。
 
 ### 完整映像檔（0x0）
 
@@ -66,13 +65,6 @@ esptool.py --chip esp32s3 -p COM5 -b 921600 write_flash \
 ```
 
 Windows 也可以使用 Espressif Flash Download Tool：選擇 ESP32-S3、16MB Flash，把完整映像檔寫到 `0x0`。
-
-### 僅應用程式（0x10000）
-
-```bash
-esptool.py --chip esp32s3 -p COM5 -b 921600 write_flash \
-  0x10000 FUJIFILMtopLCD-v0.1.0-app.bin
-```
 
 燒錄完成後按一次 RESET。正常啟動時，背部 RGB 燈會依次顯示白、藍、青、綠、琥珀，然後進入連線狀態。
 
