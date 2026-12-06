@@ -133,6 +133,13 @@ UART0，115200，GPIO43/44。可查看 PTP DeviceInfo、支援的屬性列表與
 
 ## 版本
 
+### v0.1.0 Beta 10（2026-12-06）
+
+- 拍照頁剩餘張數改為兩行顯示：上方 `SHOTS`、下方數字
+- 五位數張數不再擠壓或超出螢幕
+- 拍照頁底部第二行整體更寬鬆
+- 其餘功能同 Beta 9
+
 ### v0.1.0 Beta 9（2026-12-06）
 
 - 設定頁新增「提出議題」二維碼，掃描後開啟 `https://github.com/HDB-Studio/FUJIFILMtopLCD/issues`
