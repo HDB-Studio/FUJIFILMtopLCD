@@ -1,0 +1,6 @@
+# This repository is binary-only. Source code and build artifacts are not
+# published. Allow only documentation and release metadata in git.
+*
+!README.md
+!LICENSE
+!.gitignore

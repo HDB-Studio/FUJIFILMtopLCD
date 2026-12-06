@@ -1,0 +1,43 @@
+FUJIFILMtopLCD Firmware License (Proprietary Freeware)
+
+Copyright (c) 2026 HDB-Studio. All rights reserved.
+
+1. Grant
+
+Permission is granted to download and use the compiled firmware binary for
+personal, non-commercial purposes, free of charge.
+
+2. Restrictions
+
+You may not:
+
+(a) redistribute, publish, sublicense, sell, rent, or otherwise make the
+    firmware available to third parties;
+(b) modify, patch, or create derivative works of the firmware;
+(c) use the firmware for commercial purposes;
+(d) remove or alter copyright or proprietary notices.
+
+3. No source code
+
+No source code is provided. All rights not expressly granted are reserved.
+Public visibility of the repository does not make this project open source.
+
+4. Third-party components
+
+The firmware includes third-party open-source components distributed under
+their own licenses. Those licenses prevail over this notice for the respective
+components, including any rights they grant (for example, rights to reverse
+engineer for debugging where permitted by law).
+
+5. No warranty
+
+THE FIRMWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE
+OF THE FIRMWARE.
+
+6. Trademarks
+
+FUJIFILM and X-T5 are trademarks of FUJIFILM Corporation. This project is not
+affiliated with, endorsed by, or sponsored by FUJIFILM Corporation.
