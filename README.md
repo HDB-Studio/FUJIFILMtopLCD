@@ -1,5 +1,7 @@
 # FUJIFILMtopLCD
 
+![](https://raw.githubusercontent.com/HDB-Studio/FUJIFILMtopLCD/refs/heads/main/LOGO.png)
+
 為 **FUJIFILM X 系列** 設計的 USB 肩屏韌體，運行在 Waveshare ESP32-S3-LCD-1.47B 上。
 
 透過 USB PTP 讀取相機參數，在 172×320 螢幕上顯示光圈、快門、ISO、曝光補償、軟片模擬與拍攝模式。
