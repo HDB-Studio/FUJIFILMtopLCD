@@ -1,6 +1,6 @@
 # FUJIFILMtopLCD
 
-為 **FUJIFILM X-T5** 設計的 USB 肩屏韌體，運行在 Waveshare ESP32-S3-LCD-1.47B 上。
+為 **FUJIFILM X 系列** 設計的 USB 肩屏韌體，運行在 Waveshare ESP32-S3-LCD-1.47B 上。
 
 透過 USB PTP 讀取相機參數，在 172×320 螢幕上顯示光圈、快門、ISO、曝光補償、軟片模擬與拍攝模式。
 
@@ -13,8 +13,8 @@
 
 ## 功能
 
-- X-T5 USB PTP 參數讀取：光圈、快門、ISO、曝光補償
-- 軟片模擬：19 種 X-T5 模式的官方圖示 + 二字縮寫
+- Fujifilm X 系列 USB PTP 參數讀取：光圈、快門、ISO、曝光補償
+- 軟片模擬：內建 19 種常見模式的官方圖示 + 二字縮寫（依機型支援）
 - 拍攝模式：P / A / S / M
 - 背部 RGB 燈：開機階段與連線狀態指示
 - BOOT 鍵：單鍵切換三個頁面
@@ -40,7 +40,7 @@
 | PSRAM | 8 MB OPI |
 | RGB 燈 | 單顆 WS2812，GPIO38 |
 | 按鍵 | BOOT，GPIO0 |
-| 相機 | FUJIFILM X-T5 |
+| 相機 | Fujifilm X 系列（USB PTP） |
 | 連線 | USB-C OTG 轉接 + 資料線 |
 
 ## 相機設定
@@ -110,16 +110,20 @@ esptool.py --chip esp32s3 -p COM5 -b 921600 write_flash \
 
 UART0，115200，GPIO43/44。可查看 PTP DeviceInfo、支援的屬性列表與錯誤碼。
 
-## 相容性
+## 支援列表
 
-- 目標機型：FUJIFILM X-T5。
-- 其他 X-Processor 5 機型可能可用，但未測試；軟片模擬數值對應可能不同。
+| 系列 | 狀態 | 備註 |
+| --- | --- | --- |
+| Fujifilm X 系列 | 支援 | USB PTP / TETHER SHOOTING |
+| Fujifilm GFX 系列 | 未測試 | 協議與屬性可能不同 |
+
+- 不同 X 系列機型的可用屬性與軟片模擬數值可能不同。
 - 相機不支援的屬性會顯示 `--`，不影響其他數值。
 
 ## 已知限制
 
 - 不支援電池電量、水平儀、Wi-Fi / BLE、觸控。
-- 軟片模擬圖示涵蓋 19 種 X-T5 模式；舊機型的 Sepia 值回退為文字縮寫。
+- 軟片模擬圖示涵蓋 19 種常見模式；依機型可能缺少或多出；舊機型的 Sepia 值回退為文字縮寫。
 - 需要開發板為相機提供穩定 VBUS；供電不足會導致列舉失敗。
 - 非官方專案，Fujifilm 不提供技術支援。
 
@@ -136,7 +140,7 @@ UART0，115200，GPIO43/44。可查看 PTP DeviceInfo、支援的屬性列表與
 ### v0.1.0 Beta 1（2026-12-06）
 
 - 首個公開預覽版
-- X-T5 PTP 讀取：光圈、快門、ISO、曝光補償
+- Fujifilm X 系列 PTP 讀取：光圈、快門、ISO、曝光補償
 - 19 種軟片模擬官方圖示 + 二字縮寫
 - P/A/S/M 拍攝模式顯示
 - 背部 RGB 開機階段與連線狀態
@@ -166,11 +170,11 @@ UART0，115200，GPIO43/44。可查看 PTP DeviceInfo、支援的屬性列表與
 | [ESP32 Arduino Core](https://github.com/espressif/arduino-esp32) 3.1.1 | LGPL-2.1 |
 | [ESP-IDF](https://github.com/espressif/esp-idf) | Apache-2.0 |
 
-軟片模擬圖示字形取自 FUJIFILM X-T5 官方手冊，著作權歸 FUJIFILM Corporation 所有，僅用於相容性標識。若權利人要求，會立即移除相關資源。
+軟片模擬圖示字形取自 Fujifilm 官方手冊，著作權歸 FUJIFILM Corporation 所有，僅用於相容性標識。若權利人要求，會立即移除相關資源。
 
 ## 免責聲明
 
-- FUJIFILM、X-T5 是 FUJIFILM Corporation 的商標。
+- FUJIFILM 是 FUJIFILM Corporation 的商標。
 - 本專案為非官方 DIY 專案，與 FUJIFILM 無隸屬、合作或背書關係。
 - 使用非官方 USB Host 裝置可能影響相機保固；使用風險自負。
 - 韌體按「現狀」提供，不提供任何明示或暗示擔保。
